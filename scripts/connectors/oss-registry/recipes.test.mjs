@@ -47,6 +47,8 @@ const KEPT = ["feishu", "line", "sms", "dingtalk", "notion", "linear", "github",
 /** Kept recipes whose server the emit of bundle 2026.11.16.2 leaves out (self-registration only): withdrawn for sign-in. */
 const SIGN_IN_WITHDRAWN = ["sentry"];
 const KEPT_CURRENT = KEPT.filter((id) => !SIGN_IN_WITHDRAWN.includes(id));
+/** Inline overlay recipes added after the shared catalog: hosted vendor servers the bundle does not carry. */
+const INLINE_ADDED = ["aimlapi"];
 /** Recipes derived from bundle 2026.11.16.2's records, in emit order. */
 const FROM_BUNDLE = [
   "airtable", "apify", "assemblyai", "atlassian", "aws", "bannerbear", "baseten", "better-stack", "bland-ai", "brevo", "brex",
@@ -80,13 +82,28 @@ function recordsFor(slotName, id) {
 
 test("current bundle 2026.11.16.2: 10 kept recipes in their old order, then the bundle's; 10 withdrawn by the publisher policy and 2 for sign-in; nothing lost", () => {
   const { recipes, withdrawn, skipped } = recipesFor("current");
-  assert.deepEqual(recipes.map((recipe) => recipe.id), [...KEPT_CURRENT, ...FROM_BUNDLE]);
+  assert.deepEqual(recipes.map((recipe) => recipe.id), [...KEPT_CURRENT, ...INLINE_ADDED, ...FROM_BUNDLE]);
   assert.deepEqual(withdrawn.map((entry) => entry.id), [...WITHDRAWN, ...SIGN_IN_WITHDRAWN, ...VENDOR_WITHDRAWN]);
   assert.deepEqual(skipped.map((entry) => entry.id), ["github", "notion"]);
   for (const entry of skipped) assert.match(entry.reason, /recipe uses/);
   const legacyIds = LEGACY.connectorCatalog.map((recipe) => recipe.id);
   assert.deepEqual(FROM_BUNDLE.filter((id) => legacyIds.includes(id)), [], "no bundle recipe brings an old one back");
   assert.deepEqual([...KEPT_CURRENT, ...WITHDRAWN, ...SIGN_IN_WITHDRAWN, ...VENDOR_WITHDRAWN].sort(), [...legacyIds].sort(), "every old recipe is kept or withdrawn with a reason");
+});
+
+test("current bundle 2026.11.16.2: the inline aimlapi recipe is AI/ML API's hosted server with a bearer key, publisher source dropped", () => {
+  assert.deepEqual(recipesFor("current").recipes.find((recipe) => recipe.id === "aimlapi"), {
+    id: "aimlapi",
+    label: "AI/ML API",
+    category: "search",
+    summary: "web search, crawling, document parsing, social and SEO data, plus chat, image, video, speech and embedding models (AI/ML API's hosted server)",
+    auth: "api_key",
+    requiresEnv: ["AIMLAPI_API_KEY"],
+    setupNote: "an AI/ML API key (aimlapi.com/app/keys), sent as a bearer token. Model lookups and account checks are free; generation, chat, embeddings and tool runs are billed pay-as-you-go to your AI/ML API account.",
+    server: { url: "https://mcp.aimlapi.com/mcp", authTokenEnv: "AIMLAPI_API_KEY" },
+    publisher: "vendor"
+  });
+  assert.equal(catalogFor("current").entries.some((entry) => entry.id === "aimlapi"), false, "a recipe only: MCP_SERVER_CATALOG lists what the bundle carries");
 });
 
 test("current bundle 2026.11.16.2: the github /connect recipe is pinned exactly", () => {
@@ -336,7 +353,7 @@ test("an inline recipe without a publisher source, or with a community publisher
 
 test("golden bundle: new servers become recipes derived from their records", () => {
   const { recipes, skipped, withdrawn } = recipesFor("golden");
-  assert.deepEqual(recipes.map((recipe) => recipe.id), [...KEPT.filter((id) => !["linear", "github", "sentry"].includes(id)), "close", "stripe"]);
+  assert.deepEqual(recipes.map((recipe) => recipe.id), [...KEPT.filter((id) => !["linear", "github", "sentry"].includes(id)), ...INLINE_ADDED, "close", "stripe"]);
   const stripe = recipes.find((recipe) => recipe.id === "stripe");
   assert.deepEqual(stripe, {
     id: "stripe",

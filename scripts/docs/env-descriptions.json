@@ -725,7 +725,7 @@
     },
     "SERPAPI_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's SerpApi connector sends this SerpApi key as the bearer token to `https://mcp.serpapi.com/mcp` for search engine results (`packages/cli/src/chat/connector-recipes.generated.ts:1080`)."
+      "description": "Chat's SerpApi connector sends this SerpApi key as the bearer token to `https://mcp.serpapi.com/mcp` for search engine results (`packages/cli/src/chat/connector-recipes.generated.ts:1094`)."
     },
     "OMEGA_SERPAPI_API_KEY": {
       "group": "Web search",
@@ -1517,23 +1517,23 @@
     },
     "BLAND_AI_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Bland AI MCP connector takes a full-access Bland API key without the `Bearer` prefix; restricted keys cannot connect (`packages/cli/src/chat/connector-recipes.generated.ts:282`)."
+      "description": "Chat's Bland AI MCP connector takes a full-access Bland API key without the `Bearer` prefix; restricted keys cannot connect (`packages/cli/src/chat/connector-recipes.generated.ts:296`)."
     },
     "BROWSERLESS_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Browserless MCP connector takes a Browserless API token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:338`)."
+      "description": "Chat's Browserless MCP connector takes a Browserless API token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:352`)."
     },
     "CIRCLECI_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's CircleCI MCP connector takes a personal API token without the `Bearer` prefix and uses the token owner's project access (`packages/cli/src/chat/connector-recipes.generated.ts:394`)."
+      "description": "Chat's CircleCI MCP connector takes a personal API token without the `Bearer` prefix and uses the token owner's project access (`packages/cli/src/chat/connector-recipes.generated.ts:408`)."
     },
     "CONTEXT7_REMOTE_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's `context7-remote` MCP connector takes a Context7 teamspace API key without the `Bearer` prefix; a read-only key can retrieve documentation (`packages/cli/src/chat/connector-recipes.generated.ts:436`)."
+      "description": "Chat's `context7-remote` MCP connector takes a Context7 teamspace API key without the `Bearer` prefix; a read-only key can retrieve documentation (`packages/cli/src/chat/connector-recipes.generated.ts:450`)."
     },
     "DIFFBOT_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Diffbot MCP connector takes a Diffbot API token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:478`)."
+      "description": "Chat's Diffbot MCP connector takes a Diffbot API token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:492`)."
     },
     "FEATHERLESS_API_KEY": {
       "group": "Model endpoints",
@@ -1541,35 +1541,35 @@
     },
     "HONEYCOMB_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Honeycomb MCP connector takes a Honeycomb Management API key in `KEY_ID:SECRET_KEY` format without spaces and uses the US endpoint (`packages/cli/src/chat/connector-recipes.generated.ts:594`)."
+      "description": "Chat's Honeycomb MCP connector takes a Honeycomb Management API key in `KEY_ID:SECRET_KEY` format without spaces and uses the US endpoint (`packages/cli/src/chat/connector-recipes.generated.ts:608`)."
     },
     "JINA_AI_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Jina AI MCP connector uses this Jina AI API key for search, reranking and PDF extraction (`packages/cli/src/chat/connector-recipes.generated.ts:650`)."
+      "description": "Chat's Jina AI MCP connector uses this Jina AI API key for search, reranking and PDF extraction (`packages/cli/src/chat/connector-recipes.generated.ts:664`)."
     },
     "MAILCHIMP_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Mailchimp MCP connector takes a Mailchimp Transactional API key; a restricted key must permit the AI Agents group and the requested actions (`packages/cli/src/chat/connector-recipes.generated.ts:710`)."
+      "description": "Chat's Mailchimp MCP connector takes a Mailchimp Transactional API key; a restricted key must permit the AI Agents group and the requested actions (`packages/cli/src/chat/connector-recipes.generated.ts:724`)."
     },
     "MONDAY_COM_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's monday.com MCP connector takes a personal API token and acts with the token owner's monday.com permissions (`packages/cli/src/chat/connector-recipes.generated.ts:783`)."
+      "description": "Chat's monday.com MCP connector takes a personal API token and acts with the token owner's monday.com permissions (`packages/cli/src/chat/connector-recipes.generated.ts:797`)."
     },
     "NORTHFLANK_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Northflank MCP connector takes a team-scoped API token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:825`)."
+      "description": "Chat's Northflank MCP connector takes a team-scoped API token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:839`)."
     },
     "PADDLE_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Paddle MCP connector takes a live Paddle API key; sandbox keys do not work with its live endpoint (`packages/cli/src/chat/connector-recipes.generated.ts:867`)."
+      "description": "Chat's Paddle MCP connector takes a live Paddle API key; sandbox keys do not work with its live endpoint (`packages/cli/src/chat/connector-recipes.generated.ts:881`)."
     },
     "POSTHOG_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's PostHog MCP connector takes a personal API key created with the MCP Server preset for one PostHog project (`packages/cli/src/chat/connector-recipes.generated.ts:954`)."
+      "description": "Chat's PostHog MCP connector takes a personal API key created with the MCP Server preset for one PostHog project (`packages/cli/src/chat/connector-recipes.generated.ts:968`)."
     },
     "RESEND_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Resend MCP connector takes a Resend API key with sending access for email or full access to manage other resources (`packages/cli/src/chat/connector-recipes.generated.ts:996`)."
+      "description": "Chat's Resend MCP connector takes a Resend API key with sending access for email or full access to manage other resources (`packages/cli/src/chat/connector-recipes.generated.ts:1010`)."
     },
     "SAMBANOVA_API_KEY": {
       "group": "Model endpoints",
@@ -1577,15 +1577,15 @@
     },
     "SEMGREP_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Semgrep MCP connector accepts a Semgrep Web API token for read and write access or a Read-only token, but not a Member token (`packages/cli/src/chat/connector-recipes.generated.ts:1066`)."
+      "description": "Chat's Semgrep MCP connector accepts a Semgrep Web API token for read and write access or a Read-only token, but not a Member token (`packages/cli/src/chat/connector-recipes.generated.ts:1080`)."
     },
     "STORYBLOK_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Storyblok MCP connector takes a personal access token without the `Bearer` prefix for the Storyblok Management API (`packages/cli/src/chat/connector-recipes.generated.ts:1125`)."
+      "description": "Chat's Storyblok MCP connector takes a personal access token without the `Bearer` prefix for the Storyblok Management API (`packages/cli/src/chat/connector-recipes.generated.ts:1139`)."
     },
     "TICKTICK_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's TickTick MCP connector takes a TickTick API token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1195`)."
+      "description": "Chat's TickTick MCP connector takes a TickTick API token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1209`)."
     },
     "UPSTAGE_API_KEY": {
       "group": "Model endpoints",
@@ -1593,35 +1593,35 @@
     },
     "WEIGHTS_AND_BIASES_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Weights & Biases MCP connector takes a W&B API key without the `Bearer` prefix for the multi-tenant Cloud endpoint (`packages/cli/src/chat/connector-recipes.generated.ts:1295`)."
+      "description": "Chat's Weights & Biases MCP connector takes a W&B API key without the `Bearer` prefix for the multi-tenant Cloud endpoint (`packages/cli/src/chat/connector-recipes.generated.ts:1309`)."
     },
     "YOU_COM_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's You.com MCP connector takes a You.com API key without the `Bearer` prefix for web search and page retrieval (`packages/cli/src/chat/connector-recipes.generated.ts:1351`)."
+      "description": "Chat's You.com MCP connector takes a You.com API key without the `Bearer` prefix for web search and page retrieval (`packages/cli/src/chat/connector-recipes.generated.ts:1365`)."
     },
     "AIMLAPI_API_KEY": {
       "group": "Model endpoints",
-      "description": "Supplies the AI/ML API key for `omega chat --backend aimlapi` and `aimlapi:<model>` model specs (`packages/cli/src/connect/backend.ts:294`, `packages/cli/src/connect/backend.ts:1217`, `packages/core/src/model-registry/builtin-providers.ts:266`)."
+      "description": "Supplies the AI/ML API key for `omega chat --backend aimlapi` and `aimlapi:<model>` model specs (`packages/cli/src/connect/backend.ts:294`, `packages/cli/src/connect/backend.ts:1217`, `packages/core/src/model-registry/builtin-providers.ts:266`); chat's AI/ML API MCP connector also sends it as a bearer token to `https://mcp.aimlapi.com/mcp` (`packages/cli/src/chat/connector-recipes.generated.ts:169`)."
     },
     "ATLASSIAN_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Jira and Confluence connector sends this Atlassian service-account API key as its bearer token to the Rovo MCP server (`packages/cli/src/chat/connector-recipes.generated.ts:209`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Jira and Confluence connector sends this Atlassian service-account API key as its bearer token to the Rovo MCP server (`packages/cli/src/chat/connector-recipes.generated.ts:223`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "BETTER_STACK_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Better Stack MCP connector uses this API token for authentication; the token's scope determines which telemetry and monitoring resources it can access (`packages/cli/src/chat/connector-recipes.generated.ts:268`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Better Stack MCP connector uses this API token for authentication; the token's scope determines which telemetry and monitoring resources it can access (`packages/cli/src/chat/connector-recipes.generated.ts:282`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "BRIGHT_DATA_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Bright Data MCP connector uses this Bright Data agent API key to authenticate web searches and page reads (`packages/cli/src/chat/connector-recipes.generated.ts:324`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Bright Data MCP connector uses this Bright Data agent API key to authenticate web searches and page reads (`packages/cli/src/chat/connector-recipes.generated.ts:338`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "CHECKLY_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Checkly MCP connector accepts a user or service API key without the `Bearer` prefix, not a deprecated account key (`packages/cli/src/chat/connector-recipes.generated.ts:380`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Checkly MCP connector accepts a user or service API key without the `Bearer` prefix, not a deprecated account key (`packages/cli/src/chat/connector-recipes.generated.ts:394`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "COCKROACHDB_CLOUD_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's CockroachDB Cloud MCP connector uses a service-account API key without the `Bearer` prefix to access clusters with that account's permissions (`packages/cli/src/chat/connector-recipes.generated.ts:422`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's CockroachDB Cloud MCP connector uses a service-account API key without the `Bearer` prefix to access clusters with that account's permissions (`packages/cli/src/chat/connector-recipes.generated.ts:436`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "DEEPINFRA_API_KEY": {
       "group": "Model endpoints",
@@ -1629,39 +1629,39 @@
     },
     "EASYPOST_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's EasyPost MCP connector requires a production API key without the `Bearer` prefix; label purchases debit the account's postage wallet (`packages/cli/src/chat/connector-recipes.generated.ts:506`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's EasyPost MCP connector requires a production API key without the `Bearer` prefix; label purchases debit the account's postage wallet (`packages/cli/src/chat/connector-recipes.generated.ts:520`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "HCP_TERRAFORM_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's HCP Terraform MCP connector uses a user or team API token without the `Bearer` prefix for a US HCP Terraform organization (`packages/cli/src/chat/connector-recipes.generated.ts:580`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's HCP Terraform MCP connector uses a user or team API token without the `Bearer` prefix for a US HCP Terraform organization (`packages/cli/src/chat/connector-recipes.generated.ts:594`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "JAM_DEV_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Jam.dev MCP connector uses a workspace personal access token with MCP read-only or read/write permissions, supplied without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:636`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Jam.dev MCP connector uses a workspace personal access token with MCP read-only or read/write permissions, supplied without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:650`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "LINKUP_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Linkup MCP connector uses a Linkup account API key without the `Bearer` prefix to authenticate search, page fetch and research requests (`packages/cli/src/chat/connector-recipes.generated.ts:696`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Linkup MCP connector uses a Linkup account API key without the `Bearer` prefix to authenticate search, page fetch and research requests (`packages/cli/src/chat/connector-recipes.generated.ts:710`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "MISTRAL_AI_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Mistral AI MCP connector uses a workspace-scoped API key without the `Bearer` prefix to access workspace resources such as prompts and evaluations (`packages/cli/src/chat/connector-recipes.generated.ts:769`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Mistral AI MCP connector uses a workspace-scoped API key without the `Bearer` prefix to access workspace resources such as prompts and evaluations (`packages/cli/src/chat/connector-recipes.generated.ts:783`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "NEON_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Neon MCP connector sends this Neon API key as its bearer token for Postgres project, branch and SQL operations (`packages/cli/src/chat/connector-recipes.generated.ts:811`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Neon MCP connector sends this Neon API key as its bearer token for Postgres project, branch and SQL operations (`packages/cli/src/chat/connector-recipes.generated.ts:825`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "OXYLABS_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Oxylabs MCP connector uses an API key from an Oxylabs Web API product instance, supplied without the `Bearer` prefix, rather than Agent Browser credentials (`packages/cli/src/chat/connector-recipes.generated.ts:853`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Oxylabs MCP connector uses an API key from an Oxylabs Web API product instance, supplied without the `Bearer` prefix, rather than Agent Browser credentials (`packages/cli/src/chat/connector-recipes.generated.ts:867`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "PLANETSCALE_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's PlanetScale MCP connector authenticates with the secret of a PlanetScale organization service token, not its ID (`packages/cli/src/chat/connector-recipes.generated.ts:940`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's PlanetScale MCP connector authenticates with the secret of a PlanetScale organization service token, not its ID (`packages/cli/src/chat/connector-recipes.generated.ts:954`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "RENDER_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Render MCP connector uses a Render account API key without the `Bearer` prefix to access workspaces and services, including deployment operations (`packages/cli/src/chat/connector-recipes.generated.ts:982`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Render MCP connector uses a Render account API key without the `Bearer` prefix to access workspaces and services, including deployment operations (`packages/cli/src/chat/connector-recipes.generated.ts:996`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "RUNPOD_API_KEY": {
       "group": "Model endpoints",
@@ -1669,27 +1669,27 @@
     },
     "SCRAPERAPI_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's ScraperAPI MCP connector uses the API key from the ScraperAPI dashboard, supplied without the `Bearer` prefix, to authenticate scraping requests (`packages/cli/src/chat/connector-recipes.generated.ts:1052`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's ScraperAPI MCP connector uses the API key from the ScraperAPI dashboard, supplied without the `Bearer` prefix, to authenticate scraping requests (`packages/cli/src/chat/connector-recipes.generated.ts:1066`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "SPIDER_CLOUD_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Spider Cloud MCP connector uses a Spider Cloud API key without the `Bearer` prefix to authenticate crawling, search and browser-session requests (`packages/cli/src/chat/connector-recipes.generated.ts:1094`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Spider Cloud MCP connector uses a Spider Cloud API key without the `Bearer` prefix to authenticate crawling, search and browser-session requests (`packages/cli/src/chat/connector-recipes.generated.ts:1108`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "TELNYX_API_KEY": {
       "group": "Model endpoints",
-      "description": "Supplies the Telnyx API key for `omega chat --backend telnyx` and `telnyx:<model>` model specs; chat's Telnyx communications MCP connector also uses it as a bearer token, so supply the key without the `Bearer` prefix (`packages/cli/src/connect/backend.ts:320`, `packages/core/src/model-registry/builtin-providers.ts:298`, `packages/cli/src/chat/connector-recipes.generated.ts:1181`)."
+      "description": "Supplies the Telnyx API key for `omega chat --backend telnyx` and `telnyx:<model>` model specs; chat's Telnyx communications MCP connector also uses it as a bearer token, so supply the key without the `Bearer` prefix (`packages/cli/src/connect/backend.ts:320`, `packages/core/src/model-registry/builtin-providers.ts:298`, `packages/cli/src/chat/connector-recipes.generated.ts:1195`)."
     },
     "TYPEFULLY_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Typefully MCP connector uses a Typefully API key without the `Bearer` prefix to authenticate requests to draft, edit and schedule social posts (`packages/cli/src/chat/connector-recipes.generated.ts:1239`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Typefully MCP connector uses a Typefully API key without the `Bearer` prefix to authenticate requests to draft, edit and schedule social posts (`packages/cli/src/chat/connector-recipes.generated.ts:1253`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "VAPI_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Vapi MCP connector requires a private server-side API key without the `Bearer` prefix, not a public SDK key, for operations such as creating voice assistants and placing calls (`packages/cli/src/chat/connector-recipes.generated.ts:1281`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's Vapi MCP connector requires a private server-side API key without the `Bearer` prefix, not a public SDK key, for operations such as creating voice assistants and placing calls (`packages/cli/src/chat/connector-recipes.generated.ts:1295`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "X_TWITTER_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's X (Twitter) MCP connector uses the X app's app-only bearer token for read-only requests such as post searches and user lookups (`packages/cli/src/chat/connector-recipes.generated.ts:1323`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "Chat's X (Twitter) MCP connector uses the X app's app-only bearer token for read-only requests such as post searches and user lookups (`packages/cli/src/chat/connector-recipes.generated.ts:1337`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "AGENTCC_API_KEY": {
       "group": "Model endpoints",
@@ -1697,51 +1697,51 @@
     },
     "APIFY_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Apify connector sends this Apify API token as the bearer token to `https://mcp.apify.com` (`packages/cli/src/chat/connector-recipes.generated.ts:181`)."
+      "description": "Chat's Apify connector sends this Apify API token as the bearer token to `https://mcp.apify.com` (`packages/cli/src/chat/connector-recipes.generated.ts:195`)."
     },
     "BANNERBEAR_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Bannerbear connector sends this Bannerbear v5 API key as the bearer token to `https://mcp.bannerbear.com`; supply the key without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:240`)."
+      "description": "Chat's Bannerbear connector sends this Bannerbear v5 API key as the bearer token to `https://mcp.bannerbear.com`; supply the key without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:254`)."
     },
     "BREVO_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Brevo connector sends this Brevo API key as the bearer token to `https://mcp.brevo.com/v1/brevo/mcp`; generate the key with the MCP server option enabled (`packages/cli/src/chat/connector-recipes.generated.ts:296`)."
+      "description": "Chat's Brevo connector sends this Brevo API key as the bearer token to `https://mcp.brevo.com/v1/brevo/mcp`; generate the key with the MCP server option enabled (`packages/cli/src/chat/connector-recipes.generated.ts:310`)."
     },
     "BUFFER_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Buffer connector sends this Buffer API key as the bearer token to `https://mcp.buffer.com/mcp`; supply the key without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:352`)."
+      "description": "Chat's Buffer connector sends this Buffer API key as the bearer token to `https://mcp.buffer.com/mcp`; supply the key without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:366`)."
     },
     "CLOUDFLARE_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Cloudflare connector sends this Cloudflare user or account API token as the bearer token to `https://mcp.cloudflare.com/mcp` (`packages/cli/src/chat/connector-recipes.generated.ts:408`)."
+      "description": "Chat's Cloudflare connector sends this Cloudflare user or account API token as the bearer token to `https://mcp.cloudflare.com/mcp` (`packages/cli/src/chat/connector-recipes.generated.ts:422`)."
     },
     "CRISP_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Crisp connector sends this workspace MCP Server Token as the bearer token to `https://api.crisp.chat/mcp/`; supply the token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:450`)."
+      "description": "Chat's Crisp connector sends this workspace MCP Server Token as the bearer token to `https://api.crisp.chat/mcp/`; supply the token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:464`)."
     },
     "DIGITALOCEAN_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's DigitalOcean connector sends this personal access token as the bearer token to `https://mcp.digitalocean.com/mcp`; supply the token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:492`)."
+      "description": "Chat's DigitalOcean connector sends this personal access token as the bearer token to `https://mcp.digitalocean.com/mcp`; supply the token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:506`)."
     },
     "FIREFLIES_API_KEY_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's `fireflies-api-key` connector sends this Fireflies API key as the bearer token to `https://api.fireflies.ai/mcp` (`packages/cli/src/chat/connector-recipes.generated.ts:534`)."
+      "description": "Chat's `fireflies-api-key` connector sends this Fireflies API key as the bearer token to `https://api.fireflies.ai/mcp` (`packages/cli/src/chat/connector-recipes.generated.ts:548`)."
     },
     "HUGGING_FACE_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Hugging Face connector sends this fine-grained user access token as the bearer token to `https://huggingface.co/mcp` (`packages/cli/src/chat/connector-recipes.generated.ts:608`)."
+      "description": "Chat's Hugging Face connector sends this fine-grained user access token as the bearer token to `https://huggingface.co/mcp` (`packages/cli/src/chat/connector-recipes.generated.ts:622`)."
     },
     "KAGI_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Kagi connector sends this Kagi API key as the bearer token to `https://mcp.kagi.com/mcp` for search and page extraction (`packages/cli/src/chat/connector-recipes.generated.ts:664`)."
+      "description": "Chat's Kagi connector sends this Kagi API key as the bearer token to `https://mcp.kagi.com/mcp` for search and page extraction (`packages/cli/src/chat/connector-recipes.generated.ts:678`)."
     },
     "MEDUSA_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Medusa connector sends this Medusa Cloud personal key as the bearer token to the documentation server at `https://docs.medusajs.com/mcp`; supply the key without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:724`)."
+      "description": "Chat's Medusa connector sends this Medusa Cloud personal key as the bearer token to the documentation server at `https://docs.medusajs.com/mcp`; supply the key without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:738`)."
     },
     "MOTHERDUCK_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's MotherDuck connector sends this personal or service-account access token as the bearer token to `https://api.motherduck.com/mcp` (`packages/cli/src/chat/connector-recipes.generated.ts:797`)."
+      "description": "Chat's MotherDuck connector sends this personal or service-account access token as the bearer token to `https://api.motherduck.com/mcp` (`packages/cli/src/chat/connector-recipes.generated.ts:811`)."
     },
     "OMEGA_API_KEY": {
       "group": "Integrations",
@@ -1749,39 +1749,39 @@
     },
     "PARALLEL_SEARCH_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Parallel Search connector sends this Parallel API key as the bearer token to `https://search.parallel.ai/mcp-oauth` for web search and page extraction (`packages/cli/src/chat/connector-recipes.generated.ts:881`)."
+      "description": "Chat's Parallel Search connector sends this Parallel API key as the bearer token to `https://search.parallel.ai/mcp-oauth` for web search and page extraction (`packages/cli/src/chat/connector-recipes.generated.ts:895`)."
     },
     "PRIVATE_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Klaviyo connector passes this private API key to the local `klaviyo-mcp-server` process as `PRIVATE_API_KEY` when the value is nonempty (`packages/cli/src/chat/connector-recipes.generated.ts:674`, `packages/core/src/mcp-config.ts:243`)."
+      "description": "Chat's Klaviyo connector passes this private API key to the local `klaviyo-mcp-server` process as `PRIVATE_API_KEY` when the value is nonempty (`packages/cli/src/chat/connector-recipes.generated.ts:688`, `packages/core/src/mcp-config.ts:243`)."
     },
     "RETELL_AI_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Retell AI connector sends this Retell API key as the bearer token to `https://mcp.retellai.com`; supply the key without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1010`)."
+      "description": "Chat's Retell AI connector sends this Retell API key as the bearer token to `https://mcp.retellai.com`; supply the key without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1024`)."
     },
     "SANITY_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Sanity connector sends this Sanity API token as the bearer token to `https://mcp.sanity.io` (`packages/cli/src/chat/connector-recipes.generated.ts:1038`)."
+      "description": "Chat's Sanity connector sends this Sanity API token as the bearer token to `https://mcp.sanity.io` (`packages/cli/src/chat/connector-recipes.generated.ts:1052`)."
     },
     "SUPERHUMAN_DOCS_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Superhuman Docs connector sends this personal access token as the bearer token to `https://docs.superhuman.com/apis/mcp`; select the MCP option when creating the token and supply it without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1153`)."
+      "description": "Chat's Superhuman Docs connector sends this personal access token as the bearer token to `https://docs.superhuman.com/apis/mcp`; select the MCP option when creating the token and supply it without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1167`)."
     },
     "TINYBIRD_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Tinybird connector sends this region-aware static token as the bearer token to `https://mcp.tinybird.co`; supply the token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1209`)."
+      "description": "Chat's Tinybird connector sends this region-aware static token as the bearer token to `https://mcp.tinybird.co`; supply the token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1223`)."
     },
     "UPSTASH_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Upstash connector sends the account email and Developer API key together as the bearer token to `https://mcp.upstash.com/mcp`; use `email:key` without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1253`)."
+      "description": "Chat's Upstash connector sends the account email and Developer API key together as the bearer token to `https://mcp.upstash.com/mcp`; use `email:key` without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1267`)."
     },
     "WRIKE_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Wrike connector sends a Wrike app's permanent access token as the bearer token to `https://mcp.wrike.com/v2`; supply the token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1309`)."
+      "description": "Chat's Wrike connector sends a Wrike app's permanent access token as the bearer token to `https://mcp.wrike.com/v2`; supply the token without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:1323`)."
     },
     "ZAPIER_API_KEY": {
       "group": "Integrations",
-      "description": "Chat's Zapier connector sends this Zapier MCP connection token as the bearer token to `https://mcp.zapier.com/api/v1/connect` to run actions on the configured server (`packages/cli/src/chat/connector-recipes.generated.ts:1365`)."
+      "description": "Chat's Zapier connector sends this Zapier MCP connection token as the bearer token to `https://mcp.zapier.com/api/v1/connect` to run actions on the configured server (`packages/cli/src/chat/connector-recipes.generated.ts:1379`)."
     },
     "AI21_API_KEY": {
       "group": "Model endpoints",
@@ -1789,19 +1789,19 @@
     },
     "ASSEMBLYAI_API_KEY": {
       "group": "Integrations",
-      "description": "The AssemblyAI MCP connector sends this AssemblyAI API key as a bearer token for transcription and transcript requests (`packages/cli/src/chat/connector-recipes.generated.ts:195`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The AssemblyAI MCP connector sends this AssemblyAI API key as a bearer token for transcription and transcript requests (`packages/cli/src/chat/connector-recipes.generated.ts:209`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "BASETEN_API_KEY": {
       "group": "Model endpoints",
-      "description": "Supplies the Baseten API key for `omega chat --backend baseten` (`packages/cli/src/connect/backend.ts:226`, `packages/cli/src/connect/backend.ts:1217`); the Baseten MCP connector also uses it as a bearer token and calls for a key with management permissions (`packages/cli/src/chat/connector-recipes.generated.ts:254`)."
+      "description": "Supplies the Baseten API key for `omega chat --backend baseten` (`packages/cli/src/connect/backend.ts:226`, `packages/cli/src/connect/backend.ts:1217`); the Baseten MCP connector also uses it as a bearer token and calls for a key with management permissions (`packages/cli/src/chat/connector-recipes.generated.ts:268`)."
     },
     "BREX_API_KEY": {
       "group": "Integrations",
-      "description": "The Brex MCP connector uses this scoped Brex API token to access the expenses and transactions its scopes permit (`packages/cli/src/chat/connector-recipes.generated.ts:310`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The Brex MCP connector uses this scoped Brex API token to access the expenses and transactions its scopes permit (`packages/cli/src/chat/connector-recipes.generated.ts:324`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "BUILDKITE_API_KEY": {
       "group": "Integrations",
-      "description": "The Buildkite MCP connector uses a Buildkite API access token without the `Bearer` prefix, with the token’s scopes controlling which pipeline and build operations are available (`packages/cli/src/chat/connector-recipes.generated.ts:366`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The Buildkite MCP connector uses a Buildkite API access token without the `Bearer` prefix, with the token’s scopes controlling which pipeline and build operations are available (`packages/cli/src/chat/connector-recipes.generated.ts:380`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "CLOVASTUDIO_API_KEY": {
       "group": "Model endpoints",
@@ -1809,7 +1809,7 @@
     },
     "CRONITOR_API_KEY": {
       "group": "Integrations",
-      "description": "The Cronitor MCP connector uses the organization’s SDK Integration key without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:464`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The Cronitor MCP connector uses the organization’s SDK Integration key without the `Bearer` prefix (`packages/cli/src/chat/connector-recipes.generated.ts:478`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "DOUBLEWORD_API_KEY": {
       "group": "Model endpoints",
@@ -1817,11 +1817,11 @@
     },
     "FIVETRAN_API_KEY": {
       "group": "Integrations",
-      "description": "The Fivetran MCP connector uses a Context Layer system key’s bearer token without the `Bearer` prefix, not a Fivetran REST API key and secret (`packages/cli/src/chat/connector-recipes.generated.ts:548`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The Fivetran MCP connector uses a Context Layer system key’s bearer token without the `Bearer` prefix, not a Fivetran REST API key and secret (`packages/cli/src/chat/connector-recipes.generated.ts:562`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "INCIDENT_IO_API_KEY": {
       "group": "Integrations",
-      "description": "The incident.io MCP connector uses this incident.io API key for incident, alert and on-call operations allowed by the key’s scopes (`packages/cli/src/chat/connector-recipes.generated.ts:622`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The incident.io MCP connector uses this incident.io API key for incident, alert and on-call operations allowed by the key’s scopes (`packages/cli/src/chat/connector-recipes.generated.ts:636`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "LINEAR_API_KEY": {
       "group": "Integrations",
@@ -1829,7 +1829,7 @@
     },
     "META_ADS_API_KEY": {
       "group": "Integrations",
-      "description": "The Meta Ads MCP connector uses a Meta user access token or an Employee-role system user token with `ads_mcp_management` and either `ads_read` or `ads_management` (`packages/cli/src/chat/connector-recipes.generated.ts:738`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The Meta Ads MCP connector uses a Meta user access token or an Employee-role system user token with `ads_mcp_management` and either `ads_read` or `ads_management` (`packages/cli/src/chat/connector-recipes.generated.ts:752`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "NEBIUS_API_KEY": {
       "group": "Model endpoints",
@@ -1837,19 +1837,19 @@
     },
     "ORB_API_KEY": {
       "group": "Integrations",
-      "description": "The Orb MCP connector uses this Orb API key without the `Bearer` prefix and inherits the key’s permissions and test or live mode (`packages/cli/src/chat/connector-recipes.generated.ts:839`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The Orb MCP connector uses this Orb API key without the `Bearer` prefix and inherits the key’s permissions and test or live mode (`packages/cli/src/chat/connector-recipes.generated.ts:853`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "PARALLEL_TASK_API_KEY": {
       "group": "Integrations",
-      "description": "The Parallel Task MCP connector sends this Parallel API key as a bearer token for asynchronous research and dataset enrichment tasks (`packages/cli/src/chat/connector-recipes.generated.ts:895`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The Parallel Task MCP connector sends this Parallel API key as a bearer token for asynchronous research and dataset enrichment tasks (`packages/cli/src/chat/connector-recipes.generated.ts:909`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "PULUMI_API_KEY": {
       "group": "Integrations",
-      "description": "The Pulumi MCP connector uses a Pulumi access token without the `Bearer` prefix to access cloud resources and stacks (`packages/cli/src/chat/connector-recipes.generated.ts:968`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The Pulumi MCP connector uses a Pulumi access token without the `Bearer` prefix to access cloud resources and stacks (`packages/cli/src/chat/connector-recipes.generated.ts:982`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "ROOTLY_API_KEY": {
       "group": "Integrations",
-      "description": "The Rootly MCP connector uses a Personal, Team or Global Rootly API key without the `Bearer` prefix for incident and on-call operations (`packages/cli/src/chat/connector-recipes.generated.ts:1024`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The Rootly MCP connector uses a Personal, Team or Global Rootly API key without the `Bearer` prefix for incident and on-call operations (`packages/cli/src/chat/connector-recipes.generated.ts:1038`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "SARVAM_API_KEY": {
       "group": "Model endpoints",
@@ -1861,19 +1861,19 @@
     },
     "TEAMWORK_COM_API_KEY": {
       "group": "Integrations",
-      "description": "The Teamwork.com MCP connector uses a permanent Teamwork bearer token without the `Bearer` prefix, not a basic-auth API key (`packages/cli/src/chat/connector-recipes.generated.ts:1167`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The Teamwork.com MCP connector uses a permanent Teamwork bearer token without the `Bearer` prefix, not a basic-auth API key (`packages/cli/src/chat/connector-recipes.generated.ts:1181`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "TODOIST_API_KEY": {
       "group": "Integrations",
-      "description": "The `todoist-local` connector passes this Todoist API key to the local `todoist-mcp` process in its environment (`packages/cli/src/chat/connector-recipes.generated.ts:1219`, `packages/cli/src/chat/mcp-bridge.ts:644`)."
+      "description": "The `todoist-local` connector passes this Todoist API key to the local `todoist-mcp` process in its environment (`packages/cli/src/chat/connector-recipes.generated.ts:1233`, `packages/cli/src/chat/mcp-bridge.ts:644`)."
     },
     "UPTIMEROBOT_API_KEY": {
       "group": "Integrations",
-      "description": "The UptimeRobot MCP connector accepts a Main or Read-only API key without the `Bearer` prefix; changing monitors requires a Main key (`packages/cli/src/chat/connector-recipes.generated.ts:1267`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The UptimeRobot MCP connector accepts a Main or Read-only API key without the `Bearer` prefix; changing monitors requires a Main key (`packages/cli/src/chat/connector-recipes.generated.ts:1281`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "XATA_API_KEY": {
       "group": "Integrations",
-      "description": "The Xata MCP connector uses a Xata user or organization API key without the `Bearer` prefix to access the projects and branches within its scope (`packages/cli/src/chat/connector-recipes.generated.ts:1337`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
+      "description": "The Xata MCP connector uses a Xata user or organization API key without the `Bearer` prefix to access the projects and branches within its scope (`packages/cli/src/chat/connector-recipes.generated.ts:1351`, `packages/cli/src/chat/mcp-bridge.ts:639`)."
     },
     "OMEGA_AI21_MODEL": {
       "group": "Model endpoints",

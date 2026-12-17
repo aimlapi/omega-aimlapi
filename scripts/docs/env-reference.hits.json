@@ -11,7 +11,7 @@
     "readOnlyByExamples": 6,
     "literalOnlyNotShown": 126,
     "readSites": 626,
-    "namedSites": 800
+    "namedSites": 802
   },
   "describedButNotFound": [
     "OMEGA_CODE_WORKER_OAUTH_CLIENT_ID",
@@ -614,6 +614,8 @@
       ],
       "reads": [],
       "named": [
+        "packages/cli/src/chat/connector-recipes.generated.ts:165",
+        "packages/cli/src/chat/connector-recipes.generated.ts:169",
         "packages/cli/src/connect/vendor-metadata.ts:263",
         "packages/core/src/model-registry/builtin-providers.ts:273"
       ],
@@ -695,8 +697,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:177",
-        "packages/cli/src/chat/connector-recipes.generated.ts:181"
+        "packages/cli/src/chat/connector-recipes.generated.ts:191",
+        "packages/cli/src/chat/connector-recipes.generated.ts:195"
       ],
       "literals": []
     },
@@ -708,8 +710,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:191",
-        "packages/cli/src/chat/connector-recipes.generated.ts:195"
+        "packages/cli/src/chat/connector-recipes.generated.ts:205",
+        "packages/cli/src/chat/connector-recipes.generated.ts:209"
       ],
       "literals": []
     },
@@ -721,8 +723,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:205",
-        "packages/cli/src/chat/connector-recipes.generated.ts:209"
+        "packages/cli/src/chat/connector-recipes.generated.ts:219",
+        "packages/cli/src/chat/connector-recipes.generated.ts:223"
       ],
       "literals": []
     },
@@ -811,7 +813,7 @@
         "packages/core/src/aws-credentials.ts:161"
       ],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:219"
+        "packages/cli/src/chat/connector-recipes.generated.ts:233"
       ],
       "literals": [
         "packages/cli/src/cli-main.ts:1815",
@@ -830,7 +832,7 @@
         "packages/core/src/aws-credentials.ts:90"
       ],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:219"
+        "packages/cli/src/chat/connector-recipes.generated.ts:233"
       ],
       "literals": [
         "packages/core/src/testing/live-matrix-vendors.ts:149",
@@ -997,8 +999,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:236",
-        "packages/cli/src/chat/connector-recipes.generated.ts:240"
+        "packages/cli/src/chat/connector-recipes.generated.ts:250",
+        "packages/cli/src/chat/connector-recipes.generated.ts:254"
       ],
       "literals": []
     },
@@ -1011,8 +1013,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:250",
-        "packages/cli/src/chat/connector-recipes.generated.ts:254",
+        "packages/cli/src/chat/connector-recipes.generated.ts:264",
+        "packages/cli/src/chat/connector-recipes.generated.ts:268",
         "packages/cli/src/connect/vendor-metadata.ts:195",
         "packages/core/src/model-registry/builtin-providers.ts:192"
       ],
@@ -1029,8 +1031,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:264",
-        "packages/cli/src/chat/connector-recipes.generated.ts:268"
+        "packages/cli/src/chat/connector-recipes.generated.ts:278",
+        "packages/cli/src/chat/connector-recipes.generated.ts:282"
       ],
       "literals": []
     },
@@ -1042,8 +1044,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:278",
-        "packages/cli/src/chat/connector-recipes.generated.ts:282"
+        "packages/cli/src/chat/connector-recipes.generated.ts:292",
+        "packages/cli/src/chat/connector-recipes.generated.ts:296"
       ],
       "literals": []
     },
@@ -1071,25 +1073,12 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:292",
-        "packages/cli/src/chat/connector-recipes.generated.ts:296"
-      ],
-      "literals": []
-    },
-    "BREX_API_KEY": {
-      "group": "Integrations",
-      "documented": true,
-      "packages": [
-        "@omega/cli"
-      ],
-      "reads": [],
-      "named": [
         "packages/cli/src/chat/connector-recipes.generated.ts:306",
         "packages/cli/src/chat/connector-recipes.generated.ts:310"
       ],
       "literals": []
     },
-    "BRIGHT_DATA_API_KEY": {
+    "BREX_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -1102,7 +1091,7 @@
       ],
       "literals": []
     },
-    "BROWSERLESS_API_KEY": {
+    "BRIGHT_DATA_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -1115,7 +1104,7 @@
       ],
       "literals": []
     },
-    "BUFFER_API_KEY": {
+    "BROWSERLESS_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -1128,7 +1117,7 @@
       ],
       "literals": []
     },
-    "BUILDKITE_API_KEY": {
+    "BUFFER_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -1138,6 +1127,19 @@
       "named": [
         "packages/cli/src/chat/connector-recipes.generated.ts:362",
         "packages/cli/src/chat/connector-recipes.generated.ts:366"
+      ],
+      "literals": []
+    },
+    "BUILDKITE_API_KEY": {
+      "group": "Integrations",
+      "documented": true,
+      "packages": [
+        "@omega/cli"
+      ],
+      "reads": [],
+      "named": [
+        "packages/cli/src/chat/connector-recipes.generated.ts:376",
+        "packages/cli/src/chat/connector-recipes.generated.ts:380"
       ],
       "literals": []
     },
@@ -1166,8 +1168,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:376",
-        "packages/cli/src/chat/connector-recipes.generated.ts:380"
+        "packages/cli/src/chat/connector-recipes.generated.ts:390",
+        "packages/cli/src/chat/connector-recipes.generated.ts:394"
       ],
       "literals": []
     },
@@ -1179,8 +1181,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:390",
-        "packages/cli/src/chat/connector-recipes.generated.ts:394"
+        "packages/cli/src/chat/connector-recipes.generated.ts:404",
+        "packages/cli/src/chat/connector-recipes.generated.ts:408"
       ],
       "literals": []
     },
@@ -1192,8 +1194,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:404",
-        "packages/cli/src/chat/connector-recipes.generated.ts:408"
+        "packages/cli/src/chat/connector-recipes.generated.ts:418",
+        "packages/cli/src/chat/connector-recipes.generated.ts:422"
       ],
       "literals": []
     },
@@ -1221,8 +1223,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:418",
-        "packages/cli/src/chat/connector-recipes.generated.ts:422"
+        "packages/cli/src/chat/connector-recipes.generated.ts:432",
+        "packages/cli/src/chat/connector-recipes.generated.ts:436"
       ],
       "literals": []
     },
@@ -1258,8 +1260,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:432",
-        "packages/cli/src/chat/connector-recipes.generated.ts:436"
+        "packages/cli/src/chat/connector-recipes.generated.ts:446",
+        "packages/cli/src/chat/connector-recipes.generated.ts:450"
       ],
       "literals": []
     },
@@ -1292,8 +1294,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:446",
-        "packages/cli/src/chat/connector-recipes.generated.ts:450"
+        "packages/cli/src/chat/connector-recipes.generated.ts:460",
+        "packages/cli/src/chat/connector-recipes.generated.ts:464"
       ],
       "literals": []
     },
@@ -1305,8 +1307,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:460",
-        "packages/cli/src/chat/connector-recipes.generated.ts:464"
+        "packages/cli/src/chat/connector-recipes.generated.ts:474",
+        "packages/cli/src/chat/connector-recipes.generated.ts:478"
       ],
       "literals": []
     },
@@ -1409,8 +1411,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:474",
-        "packages/cli/src/chat/connector-recipes.generated.ts:478"
+        "packages/cli/src/chat/connector-recipes.generated.ts:488",
+        "packages/cli/src/chat/connector-recipes.generated.ts:492"
       ],
       "literals": []
     },
@@ -1422,8 +1424,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:488",
-        "packages/cli/src/chat/connector-recipes.generated.ts:492"
+        "packages/cli/src/chat/connector-recipes.generated.ts:502",
+        "packages/cli/src/chat/connector-recipes.generated.ts:506"
       ],
       "literals": []
     },
@@ -1484,8 +1486,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:502",
-        "packages/cli/src/chat/connector-recipes.generated.ts:506"
+        "packages/cli/src/chat/connector-recipes.generated.ts:516",
+        "packages/cli/src/chat/connector-recipes.generated.ts:520"
       ],
       "literals": []
     },
@@ -1528,8 +1530,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:516",
-        "packages/cli/src/chat/connector-recipes.generated.ts:520",
+        "packages/cli/src/chat/connector-recipes.generated.ts:530",
+        "packages/cli/src/chat/connector-recipes.generated.ts:534",
         "packages/core/src/web-search-providers.ts:546",
         "packages/core/src/web-search-providers.ts:548"
       ],
@@ -1543,8 +1545,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:530",
-        "packages/cli/src/chat/connector-recipes.generated.ts:534"
+        "packages/cli/src/chat/connector-recipes.generated.ts:544",
+        "packages/cli/src/chat/connector-recipes.generated.ts:548"
       ],
       "literals": []
     },
@@ -1576,8 +1578,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:544",
-        "packages/cli/src/chat/connector-recipes.generated.ts:548"
+        "packages/cli/src/chat/connector-recipes.generated.ts:558",
+        "packages/cli/src/chat/connector-recipes.generated.ts:562"
       ],
       "literals": []
     },
@@ -1784,7 +1786,7 @@
       "named": [
         "packages/agent-harness/src/agent/provider.ts:40",
         "packages/bench/src/memory-eval-embedder.ts:123",
-        "packages/cli/src/chat/connector-recipes.generated.ts:558",
+        "packages/cli/src/chat/connector-recipes.generated.ts:572",
         "packages/cli/src/chat/onboarding-wizard.ts:92",
         "packages/cli/src/chat/vertex-backend.ts:41",
         "packages/cli/src/model-resolver.ts:278",
@@ -1843,7 +1845,7 @@
       ],
       "named": [
         "packages/agent-harness/src/agent/provider.ts:41",
-        "packages/cli/src/chat/connector-recipes.generated.ts:558",
+        "packages/cli/src/chat/connector-recipes.generated.ts:572",
         "packages/core/src/vertex-anthropic-chat.ts:31"
       ],
       "literals": [
@@ -1914,8 +1916,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:576",
-        "packages/cli/src/chat/connector-recipes.generated.ts:580"
+        "packages/cli/src/chat/connector-recipes.generated.ts:590",
+        "packages/cli/src/chat/connector-recipes.generated.ts:594"
       ],
       "literals": []
     },
@@ -1927,8 +1929,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:590",
-        "packages/cli/src/chat/connector-recipes.generated.ts:594"
+        "packages/cli/src/chat/connector-recipes.generated.ts:604",
+        "packages/cli/src/chat/connector-recipes.generated.ts:608"
       ],
       "literals": []
     },
@@ -1994,25 +1996,12 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:604",
-        "packages/cli/src/chat/connector-recipes.generated.ts:608"
-      ],
-      "literals": []
-    },
-    "INCIDENT_IO_API_KEY": {
-      "group": "Integrations",
-      "documented": true,
-      "packages": [
-        "@omega/cli"
-      ],
-      "reads": [],
-      "named": [
         "packages/cli/src/chat/connector-recipes.generated.ts:618",
         "packages/cli/src/chat/connector-recipes.generated.ts:622"
       ],
       "literals": []
     },
-    "JAM_DEV_API_KEY": {
+    "INCIDENT_IO_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -2025,7 +2014,7 @@
       ],
       "literals": []
     },
-    "JINA_AI_API_KEY": {
+    "JAM_DEV_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -2038,7 +2027,7 @@
       ],
       "literals": []
     },
-    "KAGI_API_KEY": {
+    "JINA_AI_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -2048,6 +2037,19 @@
       "named": [
         "packages/cli/src/chat/connector-recipes.generated.ts:660",
         "packages/cli/src/chat/connector-recipes.generated.ts:664"
+      ],
+      "literals": []
+    },
+    "KAGI_API_KEY": {
+      "group": "Integrations",
+      "documented": true,
+      "packages": [
+        "@omega/cli"
+      ],
+      "reads": [],
+      "named": [
+        "packages/cli/src/chat/connector-recipes.generated.ts:674",
+        "packages/cli/src/chat/connector-recipes.generated.ts:678"
       ],
       "literals": []
     },
@@ -2072,8 +2074,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:692",
-        "packages/cli/src/chat/connector-recipes.generated.ts:696"
+        "packages/cli/src/chat/connector-recipes.generated.ts:706",
+        "packages/cli/src/chat/connector-recipes.generated.ts:710"
       ],
       "literals": []
     },
@@ -2102,25 +2104,12 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:706",
-        "packages/cli/src/chat/connector-recipes.generated.ts:710"
-      ],
-      "literals": []
-    },
-    "MEDUSA_API_KEY": {
-      "group": "Integrations",
-      "documented": true,
-      "packages": [
-        "@omega/cli"
-      ],
-      "reads": [],
-      "named": [
         "packages/cli/src/chat/connector-recipes.generated.ts:720",
         "packages/cli/src/chat/connector-recipes.generated.ts:724"
       ],
       "literals": []
     },
-    "META_ADS_API_KEY": {
+    "MEDUSA_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -2133,6 +2122,19 @@
       ],
       "literals": []
     },
+    "META_ADS_API_KEY": {
+      "group": "Integrations",
+      "documented": true,
+      "packages": [
+        "@omega/cli"
+      ],
+      "reads": [],
+      "named": [
+        "packages/cli/src/chat/connector-recipes.generated.ts:748",
+        "packages/cli/src/chat/connector-recipes.generated.ts:752"
+      ],
+      "literals": []
+    },
     "MISTRAL_AI_API_KEY": {
       "group": "Integrations",
       "documented": true,
@@ -2141,8 +2143,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:765",
-        "packages/cli/src/chat/connector-recipes.generated.ts:769"
+        "packages/cli/src/chat/connector-recipes.generated.ts:779",
+        "packages/cli/src/chat/connector-recipes.generated.ts:783"
       ],
       "literals": []
     },
@@ -2180,8 +2182,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:779",
-        "packages/cli/src/chat/connector-recipes.generated.ts:783"
+        "packages/cli/src/chat/connector-recipes.generated.ts:793",
+        "packages/cli/src/chat/connector-recipes.generated.ts:797"
       ],
       "literals": []
     },
@@ -2210,8 +2212,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:793",
-        "packages/cli/src/chat/connector-recipes.generated.ts:797"
+        "packages/cli/src/chat/connector-recipes.generated.ts:807",
+        "packages/cli/src/chat/connector-recipes.generated.ts:811"
       ],
       "literals": []
     },
@@ -2240,8 +2242,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:807",
-        "packages/cli/src/chat/connector-recipes.generated.ts:811"
+        "packages/cli/src/chat/connector-recipes.generated.ts:821",
+        "packages/cli/src/chat/connector-recipes.generated.ts:825"
       ],
       "literals": []
     },
@@ -2253,8 +2255,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:821",
-        "packages/cli/src/chat/connector-recipes.generated.ts:825"
+        "packages/cli/src/chat/connector-recipes.generated.ts:835",
+        "packages/cli/src/chat/connector-recipes.generated.ts:839"
       ],
       "literals": []
     },
@@ -8437,8 +8439,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:835",
-        "packages/cli/src/chat/connector-recipes.generated.ts:839"
+        "packages/cli/src/chat/connector-recipes.generated.ts:849",
+        "packages/cli/src/chat/connector-recipes.generated.ts:853"
       ],
       "literals": []
     },
@@ -8746,8 +8748,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:849",
-        "packages/cli/src/chat/connector-recipes.generated.ts:853"
+        "packages/cli/src/chat/connector-recipes.generated.ts:863",
+        "packages/cli/src/chat/connector-recipes.generated.ts:867"
       ],
       "literals": []
     },
@@ -8759,8 +8761,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:863",
-        "packages/cli/src/chat/connector-recipes.generated.ts:867"
+        "packages/cli/src/chat/connector-recipes.generated.ts:877",
+        "packages/cli/src/chat/connector-recipes.generated.ts:881"
       ],
       "literals": []
     },
@@ -8788,8 +8790,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:877",
-        "packages/cli/src/chat/connector-recipes.generated.ts:881"
+        "packages/cli/src/chat/connector-recipes.generated.ts:891",
+        "packages/cli/src/chat/connector-recipes.generated.ts:895"
       ],
       "literals": []
     },
@@ -8801,8 +8803,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:891",
-        "packages/cli/src/chat/connector-recipes.generated.ts:895"
+        "packages/cli/src/chat/connector-recipes.generated.ts:905",
+        "packages/cli/src/chat/connector-recipes.generated.ts:909"
       ],
       "literals": []
     },
@@ -8815,8 +8817,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:922",
-        "packages/cli/src/chat/connector-recipes.generated.ts:926",
+        "packages/cli/src/chat/connector-recipes.generated.ts:936",
+        "packages/cli/src/chat/connector-recipes.generated.ts:940",
         "packages/cli/src/connect/vendor-metadata.ts:158",
         "packages/core/src/model-registry/builtin-providers.ts:171",
         "packages/core/src/web-search-providers.ts:617",
@@ -8836,37 +8838,12 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:936",
-        "packages/cli/src/chat/connector-recipes.generated.ts:940"
-      ],
-      "literals": []
-    },
-    "POSTHOG_API_KEY": {
-      "group": "Integrations",
-      "documented": true,
-      "packages": [
-        "@omega/cli"
-      ],
-      "reads": [],
-      "named": [
         "packages/cli/src/chat/connector-recipes.generated.ts:950",
         "packages/cli/src/chat/connector-recipes.generated.ts:954"
       ],
       "literals": []
     },
-    "PRIVATE_API_KEY": {
-      "group": "Integrations",
-      "documented": true,
-      "packages": [
-        "@omega/cli"
-      ],
-      "reads": [],
-      "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:674"
-      ],
-      "literals": []
-    },
-    "PULUMI_API_KEY": {
+    "POSTHOG_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -8879,7 +8856,19 @@
       ],
       "literals": []
     },
-    "RENDER_API_KEY": {
+    "PRIVATE_API_KEY": {
+      "group": "Integrations",
+      "documented": true,
+      "packages": [
+        "@omega/cli"
+      ],
+      "reads": [],
+      "named": [
+        "packages/cli/src/chat/connector-recipes.generated.ts:688"
+      ],
+      "literals": []
+    },
+    "PULUMI_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -8892,7 +8881,7 @@
       ],
       "literals": []
     },
-    "RESEND_API_KEY": {
+    "RENDER_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -8905,7 +8894,7 @@
       ],
       "literals": []
     },
-    "RETELL_AI_API_KEY": {
+    "RESEND_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -8918,7 +8907,7 @@
       ],
       "literals": []
     },
-    "ROOTLY_API_KEY": {
+    "RETELL_AI_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -8928,6 +8917,19 @@
       "named": [
         "packages/cli/src/chat/connector-recipes.generated.ts:1020",
         "packages/cli/src/chat/connector-recipes.generated.ts:1024"
+      ],
+      "literals": []
+    },
+    "ROOTLY_API_KEY": {
+      "group": "Integrations",
+      "documented": true,
+      "packages": [
+        "@omega/cli"
+      ],
+      "reads": [],
+      "named": [
+        "packages/cli/src/chat/connector-recipes.generated.ts:1034",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1038"
       ],
       "literals": []
     },
@@ -8983,8 +8985,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1034",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1038"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1048",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1052"
       ],
       "literals": []
     },
@@ -9013,8 +9015,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1048",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1052"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1062",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1066"
       ],
       "literals": []
     },
@@ -9026,8 +9028,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1062",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1066"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1076",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1080"
       ],
       "literals": []
     },
@@ -9040,8 +9042,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1076",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1080",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1090",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1094",
         "packages/core/src/web-search-providers.ts:639",
         "packages/core/src/web-search-providers.ts:641"
       ],
@@ -9085,25 +9087,12 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1090",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1094"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1104",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1108"
       ],
       "literals": []
     },
     "STORYBLOK_API_KEY": {
-      "group": "Integrations",
-      "documented": true,
-      "packages": [
-        "@omega/cli"
-      ],
-      "reads": [],
-      "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1121",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1125"
-      ],
-      "literals": []
-    },
-    "STRIPE_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -9116,7 +9105,7 @@
       ],
       "literals": []
     },
-    "SUPERHUMAN_DOCS_API_KEY": {
+    "STRIPE_API_KEY": {
       "group": "Integrations",
       "documented": true,
       "packages": [
@@ -9126,6 +9115,19 @@
       "named": [
         "packages/cli/src/chat/connector-recipes.generated.ts:1149",
         "packages/cli/src/chat/connector-recipes.generated.ts:1153"
+      ],
+      "literals": []
+    },
+    "SUPERHUMAN_DOCS_API_KEY": {
+      "group": "Integrations",
+      "documented": true,
+      "packages": [
+        "@omega/cli"
+      ],
+      "reads": [],
+      "named": [
+        "packages/cli/src/chat/connector-recipes.generated.ts:1163",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1167"
       ],
       "literals": []
     },
@@ -9150,8 +9152,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1163",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1167"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1177",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1181"
       ],
       "literals": []
     },
@@ -9193,8 +9195,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1177",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1181",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1191",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1195",
         "packages/cli/src/connect/vendor-metadata.ts:289",
         "packages/core/src/model-registry/builtin-providers.ts:305"
       ],
@@ -9211,8 +9213,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1191",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1195"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1205",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1209"
       ],
       "literals": []
     },
@@ -9224,8 +9226,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1205",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1209"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1219",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1223"
       ],
       "literals": []
     },
@@ -9237,7 +9239,7 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1219"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1233"
       ],
       "literals": []
     },
@@ -9285,8 +9287,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1235",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1239"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1249",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1253"
       ],
       "literals": []
     },
@@ -9315,8 +9317,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1249",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1253"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1263",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1267"
       ],
       "literals": []
     },
@@ -9328,8 +9330,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1263",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1267"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1277",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1281"
       ],
       "literals": []
     },
@@ -9341,8 +9343,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1277",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1281"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1291",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1295"
       ],
       "literals": []
     },
@@ -9401,8 +9403,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1291",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1295"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1305",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1309"
       ],
       "literals": []
     },
@@ -9414,8 +9416,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1305",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1309"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1319",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1323"
       ],
       "literals": []
     },
@@ -9457,8 +9459,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1333",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1337"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1347",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1351"
       ],
       "literals": []
     },
@@ -9470,8 +9472,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1319",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1323"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1333",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1337"
       ],
       "literals": []
     },
@@ -9509,8 +9511,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1347",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1351"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1361",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1365"
       ],
       "literals": []
     },
@@ -9538,8 +9540,8 @@
       ],
       "reads": [],
       "named": [
-        "packages/cli/src/chat/connector-recipes.generated.ts:1361",
-        "packages/cli/src/chat/connector-recipes.generated.ts:1365"
+        "packages/cli/src/chat/connector-recipes.generated.ts:1375",
+        "packages/cli/src/chat/connector-recipes.generated.ts:1379"
       ],
       "literals": []
     }

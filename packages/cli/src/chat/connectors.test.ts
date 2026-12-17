@@ -43,8 +43,8 @@ describe("CONNECTOR_CATALOG integrity", () => {
   });
 
   it("the apps of bundle 2026.11.16.2 the catalog lists are recipes from their own records", () => {
-    // Bundle additions follow the ten kept recipes, in their generated order.
-    expect(CONNECTOR_CATALOG.slice(10).map((c) => c.id)).toEqual([
+    // Bundle additions follow the ten kept recipes and the inline aimlapi recipe, in their generated order.
+    expect(CONNECTOR_CATALOG.slice(11).map((c) => c.id)).toEqual([
       "airtable", "apify", "assemblyai", "atlassian", "aws", "bannerbear", "baseten", "better-stack", "bland-ai",
       "brevo", "brex", "bright-data", "browserless", "buffer", "buildkite", "checkly", "circleci",
       "cloudflare", "cockroachdb-cloud", "context7-remote", "crisp", "cronitor", "diffbot", "digitalocean",

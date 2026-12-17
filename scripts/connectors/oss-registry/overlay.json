@@ -297,6 +297,18 @@
       "summary": "drive a real browser — navigate, click, type, fill forms, snapshot, screenshot",
       "auth": "none",
       "setupNote": "first run downloads a browser via `npx playwright install`; the full Playwright toolset loads as governed MCP tools"
+    },
+    {
+      "id": "aimlapi",
+      "label": "AI/ML API",
+      "category": "search",
+      "summary": "web search, crawling, document parsing, social and SEO data, plus chat, image, video, speech and embedding models (AI/ML API's hosted server)",
+      "auth": "api_key",
+      "requiresEnv": ["AIMLAPI_API_KEY"],
+      "setupNote": "an AI/ML API key (aimlapi.com/app/keys), sent as a bearer token. Model lookups and account checks are free; generation, chat, embeddings and tool runs are billed pay-as-you-go to your AI/ML API account.",
+      "server": { "url": "https://mcp.aimlapi.com/mcp", "authTokenEnv": "AIMLAPI_API_KEY" },
+      "publisher": "vendor",
+      "publisherSource": "https://docs.aimlapi.com/quickstart/mcp"
     }
   ],
   "recipeExclusions": [

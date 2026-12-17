@@ -157,6 +157,20 @@ export const CONNECTOR_CATALOG: readonly ConnectorCatalogEntry[] = Object.freeze
     publisher: "vendor"
   },
   {
+    id: "aimlapi",
+    label: "AI/ML API",
+    category: "search",
+    summary: "web search, crawling, document parsing, social and SEO data, plus chat, image, video, speech and embedding models (AI/ML API's hosted server)",
+    auth: "api_key",
+    requiresEnv: ["AIMLAPI_API_KEY"],
+    setupNote: "an AI/ML API key (aimlapi.com/app/keys), sent as a bearer token. Model lookups and account checks are free; generation, chat, embeddings and tool runs are billed pay-as-you-go to your AI/ML API account.",
+    server: {
+      url: "https://mcp.aimlapi.com/mcp",
+      authTokenEnv: "AIMLAPI_API_KEY"
+    },
+    publisher: "vendor"
+  },
+  {
     id: "airtable",
     label: "Airtable",
     category: "productivity",
